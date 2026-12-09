@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Uyku Zamanlayıcı</string>
+    <string name="service_desc">Zamanlayıcı bitince ekranı kapatmak için kullanılır. Ekrandaki içeriği okumaz.</string>
+</resources>
